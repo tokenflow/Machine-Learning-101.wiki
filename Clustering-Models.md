@@ -53,6 +53,22 @@ Hierarchical Clustering works like this:
 * Step 4 - Repeat Step 3 until there is only one cluster.
 * FIN - Your model is ready.
 
+Calculating the distance between points
+===Two dimensions===
+[[file:Euclidean distance 2d.svg|thumb|right|Euclidean distance in R<sup>2</sup>]] 
+In the [[Euclidean plane]], if '''p'''&nbsp;=&nbsp;(''p''<sub>1</sub>,&nbsp;''p''<sub>2</sub>) and '''q'''&nbsp;=&nbsp;(''q''<sub>1</sub>,&nbsp;''q''<sub>2</sub>) then the distance is given by
+
+:<math>d(\mathbf{p},\mathbf{q})=\sqrt{(q_1-p_1)^2 + (q_2-p_2)^2}.</math>
+
+This is equivalent to the [[Pythagorean theorem]].
+
+Alternatively, it follows from ({{EquationRef|2}}) that if the [[Polar coordinate system|polar coordinates]] of the point '''p''' are (''r''<sub>1</sub>,&nbsp;θ<sub>1</sub>) and those of '''q''' are (''r''<sub>2</sub>,&nbsp;θ<sub>2</sub>), then the distance between the points is
+
+:<math>\sqrt{r_1^2 + r_2^2 - 2 r_1 r_2 \cos(\theta_1 - \theta_2)}.</math>
+
+
+
+
 There are a few methods we an take to find the distance between clusters. This could be either:
 * Closest points from each cluster.
 * Furthest points from each cluster.
