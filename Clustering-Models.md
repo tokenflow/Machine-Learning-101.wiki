@@ -53,23 +53,27 @@ Hierarchical Clustering works like this:
 * Step 4 - Repeat Step 3 until there is only one cluster.
 * FIN - Your model is ready.
 
-Calculating the distance between points
-===Two dimensions===
-[[file:Euclidean distance 2d.svg|thumb|right|Euclidean distance in R<sup>2</sup>]] 
-In the [[Euclidean plane]], if '''p'''&nbsp;=&nbsp;(''p''<sub>1</sub>,&nbsp;''p''<sub>2</sub>) and '''q'''&nbsp;=&nbsp;(''q''<sub>1</sub>,&nbsp;''q''<sub>2</sub>) then the distance is given by
+### Calculating the distance between points:
+* One Dimension  
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/ed5ef259874b273fc01a34d97209b150f0e75de8)  
+* Two dimensions  
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/4febdae84cbc320c19dd13eac5060a984fd438d8)  
+This is equivalent to the Pythagorean theorem.
+* Three dimensions  
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/b48fad52918eb76d14c4f17973ae210f7c1a6312)  
+* N dimensions  
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/e99e0fc30fad6a8422c82be9df69677a24b1ac72)  
+* Squared Euclidean distance  
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/adaa815b57c20bfc21e105b4ef3d11e0055c989e)  
+The standard Euclidean distance can be squared in order to place progressively greater weight on objects that are farther apart. In this case, the equation becomes Squared Euclidean distance is not a metric, as it does not satisfy the triangle inequality; however, it is frequently used in optimization problems in which distances only have to be compared.
 
-:<math>d(\mathbf{p},\mathbf{q})=\sqrt{(q_1-p_1)^2 + (q_2-p_2)^2}.</math>
-
-This is equivalent to the [[Pythagorean theorem]].
-
-Alternatively, it follows from ({{EquationRef|2}}) that if the [[Polar coordinate system|polar coordinates]] of the point '''p''' are (''r''<sub>1</sub>,&nbsp;θ<sub>1</sub>) and those of '''q''' are (''r''<sub>2</sub>,&nbsp;θ<sub>2</sub>), then the distance between the points is
-
-:<math>\sqrt{r_1^2 + r_2^2 - 2 r_1 r_2 \cos(\theta_1 - \theta_2)}.</math>
+It is also referred to as quadrance within the field of rational trigonometry.
 
 
 
+### Find the distance between clusters
 
-There are a few methods we an take to find the distance between clusters. This could be either:
+There are a few methods we can take to find the distance between clusters. This could be either:
 * Closest points from each cluster.
 * Furthest points from each cluster.
 * Average distance of each cluster.
