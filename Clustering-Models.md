@@ -81,13 +81,15 @@ There are a few methods we can take to find the distance between clusters. This 
 
 ![Agglomerative HC](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/agglomerative-hc.png)
 
-Each step is stored within a dendrogram. Dendrograms are scaled by distance between each point. Using these dendrograms you can see the hierarchy of each cluster to determine which cluster was created in the relevant order. You can also use these to create thresh holds of where to limit the height of the HC to find the most optimal set of clusters.
+### How Dendrogram works
 
-Dendrograms are easy to decipher, you can simply calculate how many clusters there are based on the amount of lines the thresh hold crosses through. 
+Each step is stored within a dendrogram. Dendrograms are scaled by the distance between each point. Using these dendrograms you can see the hierarchy of each cluster to determine which cluster was created in the relevant order. You can also use these to create thresh holds of where to limit the height of the HC to find the most optimal set of clusters.
+
+Dendrograms are easy to decipher, you can simply calculate how many clusters there are based on the number of lines the thresh hold crosses through. 
 
 ![Dendrograms](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/dendrograms.png)
 
-The longest distance of a horizontal line without it crossing any other lines is the optimal set of clusters to use for your model. Using the image as an example, 2 clusters would be the most optimal. 
+**The longest distance of a horizontal line without it crossing any other lines** is the optimal set of clusters to use for your model. Using the image as an example, 2 clusters would be the most optimal. 
 
 See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/3.%20clustering/1.%20hierarchical_clustering.py) for an example of a Hierarchical Clustering model. To make this use the [AgglomerativeClustering](http://scikit-learn.org/stable/modules/generated/sklearn.cluster.AgglomerativeClustering.html) class from the Scikit-Learn library.
 
