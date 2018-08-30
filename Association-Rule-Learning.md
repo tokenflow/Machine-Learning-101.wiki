@@ -2,7 +2,7 @@
 
 Association rules analysis is a technique to uncover how items are associated to each other.
 
-## Table of Contents
+## Association Rule Learning models:
 * [Apriori](#apriori)
 * [Eclat](#eclat)
 
@@ -24,6 +24,26 @@ This is how it works:
 * Step 2 - Take all subsets in transactions having higher support than minimum support.
 * Step 3 - Take all the rules of these subsets having higher confidence than minimum confidence.
 * Step 4 - Sort the rules by decreasing lift.
+## Example  
+
+let's say we have the following 4 transactions, where m -- > mobile,p --> power bank, c --> charger  
+calculate the support factor for each item
+
+| Transaction  | Items |
+| ------------- | ------------- |
+| 1  | (m,c)(m,p)(m,p,c)  |
+| 2  | (m,c)(c,p) |
+| 3  | (m,p)(m,c)  |
+| 4  | (m,c)  |
+
+
+| Item  | # Transaction | Support|
+| ------------- | ------------- |-------------|
+|(m,c)| 5/5|100%|
+|(m,p)| 2/5|40%|
+|(c,p)| 1/5|20%|
+|(m,p,c)| 1/5|20%|
+
 
 See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/4.%20association_rule_learning/0.%20apriori.py) for an example of an Apriori model. This uses an amazing python script [apyori](https://github.com/ymoch/apyori) from ymoch.
 
